@@ -1,0 +1,63 @@
+ticker,period_end,metric,value,pdf_page,evidence,source_url
+SRU.UN,2026-09-30,ffo_unit_9m,1.66,5,FFO(2)(3)(4)(5) $0.55/$0.54 $0.60/$0.59 $1.70/$1.66 $1.77/$1.73,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,affo_unit_9m,1.51,5,AFFO(2)(3)(4)(5) $0.48/$0.47 $0.49/$0.48 $1.55/$1.51 $1.59/$1.56,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,nav_unit,35.49,4,NAV per Unit – diluted(3) $35.49 $35.93 $35.70,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,debt_ratio,45.1,4,Debt to Aggregate Assets(3)(4)(5) 45.1 % 44.4 % 44.4 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,debt_ebitda,9.9,4,Adjusted Debt to Adjusted EBITDA(3)(4)(5) 9.9X 9.7X 9.6X,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,interest_coverage,2.5,4,Interest coverage ratio(3)(4) 2.5X 2.6X 2.6X,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,occupancy,98.2,4,In-place and committed occupancy rate 98.2 % 98.6 % 98.6 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,spnoi_growth_9m,2.0,5,Change in SPNOI(2)(3) 2.5 % 2.6 % 2.0 % 3.7 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,affo_payout_9m_reported,89.7,5,Payout Ratio to AFFO(2)(3)(4)(5) 96.8 % 95.1 % 89.7 % 87.4 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,debt_gross_book,53.0,58,Debt to Gross Book Value(1)(4)(5) Net debt / Gross book value(9) ≤ 6 0 % 53.0 % 52.8 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,avg_interest_rate,4.03,4,Weighted average interest rate(3)(4) 4.03 % 4.00 % 3.94 %,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,units_diluted,182633169,4,"Units outstanding – diluted(7) 182,633,169 182,242,010 182,187,277",https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+SRU.UN,2026-09-30,avg_debt_term,3.0,4,Weighted average term of debt (in years) 3.0 3.4 2.9,https://smartcentres.com/wp-content/uploads/2026/11/2026-Q3-MDA.pdf
+REI.UN,2026-09-30,ffo_unit_9m,1.24,24,FFO per unit - diluted $ 0.44 $ 0.46 $ (0.02) $ 1.24 $ 1.42 $ (0.18),https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+REI.UN,2026-09-30,affo_unit_9m,1.03,25,AFFO per unit - diluted $ 0.37 $ 0.40 $ (0.03) $ 1.03 $ 1.22 $ (0.19),https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+REI.UN,2026-09-30,nav_unit,24.89,18,Net book value per unit $ 24.89 $ 24.81 $ 24.37,https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+REI.UN,2026-09-30,debt_ebitda,8.81,18,Adjusted Spot Debt to Adjusted EBITDA at RioCan's Proportionate Share (i) (iii) 8.81 8.64,https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+REI.UN,2026-09-30,occupancy,97.8,15,Committed Occupancy 98.9 % 89.7 % 98.2 % 98.4 % 91.4 % 97.8 %,https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+REI.UN,2026-09-30,spnoi_growth_9m,4.4,20,"Same Property NOI (i) $ 163,406 $ 156,995 4.1 % $ 481,911 $ 461,664 4.4 %",https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf
+CRT.UN,2026-09-30,ffo_unit_9m,1.076,11,"FFO per unit - diluted (non-GAAP) 2,4,5 $ 0.369 $ 0.338 9.2 % $ 1.076 $ 1.022 5.3 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,affo_unit_9m,0.990,11,"AFFO per unit - diluted (non-GAAP) 2,4,5,6 $ 0.337 $ 0.313 7.7 % $ 0.990 $ 0.949 4.3 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,nav_unit,19.27,11,"Net asset value per unit 2, 8 $ 19.27 $ 17.96 7.3 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,debt_ratio,38.7,11,Indebtedness ratio 38.7 % 39.8 % (1.1) %,https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,debt_ebitda,6.49,31,Total indebtedness / EBITFV 2 6.49 6.77,https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,interest_coverage,3.56,11,"Interest coverage ratio 4,10 3.56 3.37 5.6 % 3.52 3.49 0.9 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,occupancy,99.5,11,"Occupancy rate 11, 12 99.5 % 99.4 % 0.1 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,spnoi_growth_9m,2.9,25,"Same property NOI 1 $ 121,860 $ 117,426 3.8 % $ 359,599 $ 349,600 2.9 %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+CRT.UN,2026-09-30,affo_payout_9m_reported,72.7,11,"AFFO payout ratio 4,6 72.7 % 75.7 % (3.0) % 72.7 % 73.8 % (1.1) %",https://s22.q4cdn.com/762287231/files/content_files/CT-REIT-Q3-2026-Unitholder-Report-High-Quality.pdf
+FCR.UN,2026-09-30,ffo_unit_9m,0.99,24,FFO per diluted unit $ 0.37 $ 0.32 $ 0.99 $ 0.98,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,affo_unit_9m,0.78,24,AFFO per diluted unit $ 0.31 $ 0.26 $ 0.78 $ 0.78,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,nav_unit,23.16,23,Net Asset Value per unit (2) $ 23.16 $ 22.29,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,debt_ratio,44.2,23,Net debt to total assets (2) (4) 44.2% 44.6%,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,debt_ebitda,8.9,23,Net debt to Adjusted EBITDA (2) (4) 8.9x 9.2x,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,interest_coverage,2.5,48,Adjusted EBITDA interest coverage (1) 2.5 2.4,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,occupancy,96.9,24,Total portfolio occupancy 96.9% 97.1%,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,spnoi_growth_9m,4.7,44,Total Same Property NOI Growth (2) 5.2% 7.2% 4.7% 4.2%,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+FCR.UN,2026-09-30,affo_payout_9m_reported,88.2,24,AFFO payout ratio 73.7% 85.6% 88.2% 85.4%,https://fcr.ca/wp-content/uploads/2026/11/2026-Q3-Report-FINAL.pdf
+CHP.UN,2026-09-30,ffo_unit_9m,0.821,51,FFO(1) per unit diluted $ 0.284 $ 0.278 $ 0.006 $ 0.821 $ 0.807 $ 0.014,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,affo_unit_9m,0.678,51,AFFO(1) per unit diluted $ 0.214 $ 0.192 $ 0.022 $ 0.678 $ 0.672 $ 0.006,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,nav_unit,15.04,12,Net Asset Value (“NAV”)(1)(iii) per unit $ 15.04 $ 14.53,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,debt_ratio,40.6,12,Adjusted debt to total assets(1)(v)* 40.6 % 40.6 %,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,debt_ebitda,7.2,12,Adjusted debt to EBITDAFV(1)(v)(vi)* 7.2x 7.1x,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,interest_coverage,3.4,31,Interest Coverage Ratio(1)(iii)(iv) 3.4 x 3.2 x,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,occupancy,97.8,12,Occupancy*(i) 97.8 % 98.0 %,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,spnoi_growth_9m,2.9,49,"Same-Asset NOI, Cash Basis increased by 3.1% and 2.9% for each of the three and nine month periods, respectively, primarily",https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CHP.UN,2026-09-30,affo_payout_9m_reported,86.0,51,AFFO(1) payout ratio - diluted 91.0 % 100.2 % (9.2) % 86.0 % 85.7 % 0.3 %,https://www.choicereit.ca/wp-content/uploads/2026/11/Choice-REIT-Quarterly-Report-Q3-2026_En_AODA.pdf
+CRR.UN,2026-09-30,ffo_unit_9m,1.00,7,FFO(*) (1) per Unit $0.34 $0.33 +3.0 % $1.00 $0.98 +2.0 %,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,affo_unit_9m,0.89,7,AFFO(*) (1) per Unit $0.30 $0.30 — % $0.89 $0.86 +3.5 %,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,debt_ratio,41.9,7,Debt to gross fair value(*) (“D/GFV”) 41.9 % 41.9 % — % N/A N/A N/A,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,debt_ebitda,7.91,43,Debt to trailing 12 months adjusted EBITDA(*) (1) 7.91x 7.66x 7.66x,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,interest_coverage,3.33,7,Interest coverage ratio(*) (1) 3.33x 3.46x -0.13x 3.36x 3.39x -0.03x,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,occupancy,97.7,7,Committed occupancy 97.7 % 97.5 % +0.2 % N/A N/A N/A,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,spnoi_growth_9m,3.2,7,"Commercial same-asset property cash NOI(*) $86,513 $84,257 +2.7 % $255,934 $248,001 +3.2 %",https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+CRR.UN,2026-09-30,affo_payout_9m_reported,76.5,7,AFFO(*) (1) payout ratio 75.1 % 75.6 % -0.5 % 76.5 % 77.4 % -0.9 %,https://investors.crombie.ca/_resources/reports/quarterly/2026/Q3-2026-Quarterly-Report.pdf
+PLZ.UN,2026-09-30,ffo_unit_9m,0.317,11,FFO per unit – diluted(1) $ 0.115 $ 0.110 4.6% $ 0.317 $ 0.297 6.7%,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,affo_unit_9m,0.234,11,AFFO per unit – diluted(1) $ 0.082 $ 0.077 6.5% $ 0.234 $ 0.218 7.3%,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,debt_ratio,50.7,7,Debt to gross assets (including right-of-use land leases)(1) 50.7% 53.4% 53.5%,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,debt_ebitda,8.5,7,Net debt to adjusted EBITDA (including right-of-use land leases)(1) 8.5 9.2 9.2,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,interest_coverage,2.54,7,Interest coverage ratio(1) 2.54x 2.45x 2.44x,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,occupancy,98.3,7,Committed occupancy – including non-consolidated investments(6) 98.3% 97.9% 97.5%,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,spnoi_growth_9m,2.2,10,"Same-asset NOI $ 58,123 $ 56,868 2.2%",https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf
+PLZ.UN,2026-09-30,affo_payout_9m_reported,89.9,11,AFFO payout ratio – basic(1) 85.6% 91.0% 89.9% 96.1%,https://plaza.ca/wp-content/uploads/2026/11/Q3-2026-Financial-Report.pdf

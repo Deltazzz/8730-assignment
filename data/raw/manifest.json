@@ -1,0 +1,42 @@
+[
+  {
+    "file": "prices.csv",
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://pypi.org/project/yfinance/",
+    "rows": 24822,
+    "retrieved_utc": "2026-12-30T15:35:22+00:00",
+    "sha256": "5bd2a1766968b56f49dcb59a321650abb19212078462887154f8961595b6d17d"
+  },
+  {
+    "file": "annual_financials.csv",
+    "source": "Yahoo Finance via yfinance",
+    "url": "https://pypi.org/project/yfinance/",
+    "rows": 203,
+    "retrieved_utc": "2026-12-30T15:35:25+00:00",
+    "sha256": "2bdf9fa92481ec3e45f35df641188c68cea4501034c473d3f7c139ba0c3a8673"
+  },
+  {
+    "file": "boc_rates.csv",
+    "source": "Bank of Canada Valet API",
+    "url": "https://www.bankofcanada.ca/valet/docs",
+    "rows": 8467,
+    "retrieved_utc": "2026-12-30T15:35:26+00:00",
+    "sha256": "a3a574bc7163545c53a6b38e2bb6108cbe6e770c03f580f5f1f30cbb45bda380"
+  },
+  {
+    "file": "wowa_reits.csv",
+    "source": "WOWA.ca web page (scraped)",
+    "url": "https://wowa.ca/reit-canada",
+    "rows": 35,
+    "retrieved_utc": "2026-12-30T15:35:26+00:00",
+    "sha256": "7b33621f201103789440058df6ed3b85849d5a3f3907daefb8ca8f40797e3b10"
+  },
+  {
+    "file": "filing_metrics.csv",
+    "source": "REIT Q3 2026 reports (PDF)",
+    "url": "see source_url column",
+    "rows": 62,
+    "retrieved_utc": "2026-12-30T15:35:37+00:00",
+    "sha256": "48e4db440d75267d064228755bd1a904df6acba82ac4e3c54654099b5b2eba67"
+  }
+]
