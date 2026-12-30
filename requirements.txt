@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+beautifulsoup4
+pypdf
+yfinance
+SQLAlchemy
+matplotlib
+pytest
